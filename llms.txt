@@ -14,8 +14,8 @@
 - Lighting contractor
 
 ## Guides
-- [Electrician Santa Clara CA for Home Electrical Work](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrician-santa-clara-ca/): Need an electrician Santa Clara CA homeowners can talk with? Get clear recommendations and written pricing for your Santa Clara project. Call Avant Electric.
 - [Electrical Contractor in Santa Clara CA](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrical-contractor-santa-clara-ca/): If you are looking for an electrical contractor in Santa Clara, CA, choose someone who will understand the issue, inspect the relevant parts of the system, an
+- [Electrician Santa Clara CA for Home Electrical Work](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrician-santa-clara-ca/): Need an electrician Santa Clara CA homeowners can talk with? Get clear recommendations and written pricing for your Santa Clara project. Call Avant Electric.
 - [Residential Electrician in Santa Clara CA](https://local-business-guides.github.io/avant-electric-inc-santa-clara/residential-electrician-santa-clara-ca/): If you are asking, “residential electrician in santa clara ca?” choose a licensed professional who can inspect the problem, explain the proposed work, and tel
 - [Commercial Electrician in Santa Clara CA](https://local-business-guides.github.io/avant-electric-inc-santa-clara/commercial-electrician-santa-clara-ca/): If you are searching for a commercial electrician in Santa Clara, CA, choose someone who can assess the existing system, explain the proposed work, and plan
 - [Electrical Panel Upgrade in Santa Clara CA](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrical-panel-upgrade-santa-clara-ca/): If you're asking about an electrical panel upgrade in santa clara ca, the right work depends on the panel's condition, your home's electrical demand, and any
@@ -40,6 +40,7 @@
 - [Electrician closest to me Santa Clara](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrician-closest-to-me-santa-clara/): Looking for an electrician closest to me Santa Clara? Plan repairs or upgrades with clear written pricing. Contact Avant Electric Inc. about your project.
 
 ## Newsroom
+- [Avant Electric's New Santa Clara Guide Helps Residents Plan Electrical Repairs and Upgrades](https://local-business-guides.github.io/avant-electric-inc-santa-clara/news/2026-12-15-avant-electric-s-new-santa-clara-guide-helps/): Avant Electric Inc. has published a guide for Santa Clara readers considering electrical repairs, upgrades or new installations. (2026-12-15)
 - [Avant Electric Inc. Publishes Santa Clara Electrical Cost Guide](https://local-business-guides.github.io/avant-electric-inc-santa-clara/news/2026-11-29-avant-electric-inc-publishes-santa-clara/): Avant Electric Inc. published a guide on affordable electrical services in Santa Clara, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-29)
 - [Avant Electric Inc. Shares Guide for Santa Clara Electrical Customers](https://local-business-guides.github.io/avant-electric-inc-santa-clara/news/2026-11-27-avant-electric-inc-shares-guide-for-santa-clara/): Avant Electric Inc. has published a guide about choosing a top rated electrician in Santa Clara, with related video and audio content. (2026-11-27)
 - [Avant Electric Inc. Publishes Guide to Local Electrician CA Santa Clara](https://local-business-guides.github.io/avant-electric-inc-santa-clara/news/2026-11-23-avant-electric-inc-publishes-guide-to-local/): Avant Electric Inc. published a guide about local electrical services in Santa Clara, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-23)
@@ -56,4 +57,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/avant-electric-inc-santa-clara/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/avant-electric-inc-santa-clara/news/rss.xml)
-- [Main resource site](https://avant-electric-santa-clara.localwebsites.chatgpt.site)
+- [Main resource site](https://avant-electric-santa-clara.localwebsites.chatgpt.site/news/2026-12-11-santa-clara-readers-get-a-new-avant-electric-guide-and-media/)
