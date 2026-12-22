@@ -14,7 +14,6 @@
 - Lighting contractor
 
 ## Guides
-- [electrician ca near me in Santa Clara](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrician-ca-near-me/): Searching electrician ca near me? Get clear guidance on repairs and upgrades from Avant Electric Inc. in Santa Clara. Call to discuss your project.
 - [Electrician Santa Clara CA for Home Electrical Work](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrician-santa-clara-ca/): Need an electrician Santa Clara CA homeowners can talk with? Get clear recommendations and written pricing for your Santa Clara project. Call Avant Electric.
 - [Electrical Contractor in Santa Clara CA](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrical-contractor-santa-clara-ca/): If you are looking for an electrical contractor in Santa Clara, CA, choose someone who will understand the issue, inspect the relevant parts of the system, an
 - [Residential Electrician in Santa Clara CA](https://local-business-guides.github.io/avant-electric-inc-santa-clara/residential-electrician-santa-clara-ca/): If you are asking, “residential electrician in santa clara ca?” choose a licensed professional who can inspect the problem, explain the proposed work, and tel
@@ -30,6 +29,7 @@
 - [Can I Hire an Electrician in Santa Clara for Wiring?](https://local-business-guides.github.io/avant-electric-inc-santa-clara/can-i-hire-an-electrician-in-santa-clara-for-wiring/): If you are asking, "can i hire an electrician in santa clara for wiring?" yes, you can hire an electrician for wiring work, from a repair or extension to a ne
 - [Emergency Electrician in Santa Clara for Power Outage](https://local-business-guides.github.io/avant-electric-inc-santa-clara/emergency-electrician-in-santa-clara-for-power-outage/): If you need an emergency electrician in Santa Clara for a power outage, first find out whether the outage affects nearby homes or only your property.
 - [Electrician Near Santa Clara for Generator Installation](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrician-near-santa-clara-for-generator-installation/): If you're looking for an electrician near Santa Clara for generator installation, hire a provider who can assess your electrical load, plan a safe connection
+- [electrician ca near me in Santa Clara](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrician-ca-near-me/): Searching electrician ca near me? Get clear guidance on repairs and upgrades from Avant Electric Inc. in Santa Clara. Call to discuss your project.
 - [affordable electrician ca Santa Clara, a planning guide](https://local-business-guides.github.io/avant-electric-inc-santa-clara/affordable-electrician-ca-santa-clara/): Plan electrical work with an affordable electrician ca Santa Clara for repairs, upgrades and installations. Contact Avant Electric Inc. today.
 - [Electrician ca in santa clara for Home Projects](https://local-business-guides.github.io/avant-electric-inc-santa-clara/electrician-ca-in-santa-clara/): Looking for electrician ca in santa clara? Plan repairs and installations with written pricing for your Santa Clara property. Call Avant Electric Inc. today.
 - [best electrician ca Santa Clara for your home](https://local-business-guides.github.io/avant-electric-inc-santa-clara/best-electrician-ca-santa-clara/): Searching for best electrician ca Santa Clara? Get clear project planning for repairs and upgrades in Santa Clara. Call Avant Electric Inc. to discuss your ne
@@ -56,4 +56,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/avant-electric-inc-santa-clara/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/avant-electric-inc-santa-clara/news/rss.xml)
-- [Main resource site](https://avant-electric-santa-clara-services.localwebsites.chatgpt.site)
+- [Main resource site](https://avant-electric-santa-clara.localwebsites.chatgpt.site)
